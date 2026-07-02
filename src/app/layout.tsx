@@ -9,9 +9,9 @@ const nunito = Nunito({
 });
 
 export const metadata: Metadata = {
-  title: "Wonder Minds Junior — Summer Learning Workbook for Ages 5–8",
+  title: "Wonder Minds Junior — Screen-Free Summer Workbook, Ages 5–8",
   description:
-    "62 pages. 60+ screen-free activities for curious kids aged 5–8. Explore world geography, STEM, creativity, kindness & more. Available on Amazon.",
+    "62 pages. 60+ screen-free activities for curious kids aged 5–8. Geography, STEM, creativity & more. Available on Amazon.",
 };
 
 export default function RootLayout({
