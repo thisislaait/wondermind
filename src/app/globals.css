@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-nunito);
+
+  --color-wm-purple: #301C59;
+  --color-wm-cream: #F8F2E9;
+  --color-wm-orange: #F5A400;
+  --color-wm-pink: #FF70E0;
+  --color-wm-blue: #A8EEF8;
+  --color-wm-beige: #FAF6F0;
+}
+
+body {
+  font-family: var(--font-nunito), sans-serif;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
