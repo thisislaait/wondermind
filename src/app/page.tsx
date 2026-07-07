@@ -160,7 +160,7 @@ export default function Home() {
 
       {/* ── NAV ── */}
       <nav className="bg-wm-purple sticky top-0 z-50 px-8 md:px-12 py-4 flex items-center justify-between shadow-[0_2px_24px_rgba(0,0,0,0.22)]">
-        <span className="text-wm-cream font-black text-lg tracking-tight">✦ Wonder Minds Junior</span>
+        <span className="text-wm-cream font-black text-lg tracking-tight">✦ Wonder Minds</span>
         <div className="flex items-center gap-5">
           <span className="hidden md:block text-wm-cream/45 text-sm font-bold">62 pages · Ages 5–8</span>
           <a
